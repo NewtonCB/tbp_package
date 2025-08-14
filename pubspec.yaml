@@ -1,0 +1,29 @@
+name: tbp_package
+description: A Flutter package for thermal Bluetooth label printing supporting multiple protocols (CPCL, ESC, TSPL, ZPL) on both iOS and Android platforms.
+version: 1.0.0
+homepage: https://github.com/NewtonCB/tbp_package
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: ^11.0.1
+  image: ^4.1.3
+  qr_flutter: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.tbp_package
+        pluginClass: TbpPackagePlugin
+      ios:
+        pluginClass: TbpPackagePlugin 
